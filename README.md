@@ -2,7 +2,10 @@
 
 The plain-text editor of the Mori desktop, made for quick edits such as a configuration file or a note: tabs, find and replace, encoding detection and syntax highlighting for common languages. It is not meant to replace a code editor.
 
-<img src="screenshots/text-editor.png" alt="Text Editor" width="945">
+<img src="screenshots/text-editor.png" alt="Mori Text Editor" width="945">
+
+*Inherited reference capture, not a Mori OS screenshot: the image holds only the application window, with no Cutefish name in it, while the decoration behind it is upstream's. Mori's own captures come once
+the Mori session boots - see [screenshots/README.md](screenshots/README.md).*
 
 ## Dependencies
 
@@ -60,3 +63,7 @@ for how the pieces fit.
 integration, the reusable workflows in
 [`Morii-OS/.github`](https://github.com/Morii-OS/.github), against Mori sources on
 every push and pull request.
+
+**Status.** Mori CI builds it and runs its 77 tests on every push and pull request. Mori publishes no download yet - no APT repository, no signing key of its own, no ISO to install from - so the way to use it is to build it from source.
+
+**Contributing.** [How to send a change](https://github.com/Morii-OS/.github/blob/main/CONTRIBUTING.md) - [build guide](https://github.com/Morii-OS/mori-os/blob/main/docs/building.md) - [where to ask](https://github.com/Morii-OS/.github/blob/main/SUPPORT.md)
